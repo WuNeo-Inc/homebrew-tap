@@ -3,9 +3,9 @@
 cask "runrack" do
   arch arm: "-arm64", intel: ""
 
-  version "0.6.6"
-  sha256 arm:   "37aee7d6f7329622184ffdee82cb179cdc887a1ebbc1b17d5bc00f320116861f",
-         intel: "adbc7ad7b9722c432d296ba32702c7615b3b9e87df8fc1d3a0c75990bc4b509c"
+  version "0.6.7"
+  sha256 arm:   "770c3efe10c99205cb0108302eb1b1f7ae4b773b6d0854211ae8d004d6f1f91b",
+         intel: "da4dfc58aeab70f99f7a5c7475cd3ed01c780aba91a9ef2dacaeb000108b07b3"
 
   # No `verified:` although the download host is not the homepage's: Homebrew
   # now verifies that by itself, and warns about the parameter.
